@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Rubik:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --preto: #0d0d0d;
+    --pretoOpacity: #0d0d0da4;
+    --verde: #009b4e;
+    --vermelho: #b6181d;
+    --amarelo: #fdf003;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: rubik;
+    scrollbar-width: thin;
+}
+
+h1 {
+    font-size: 3em;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.verTodos{
+    text-decoration: none;
+    display: block;
+    color: rgb(255, 255, 255);
+    text-align: center; 
+    font-size: 0.8em;
+}
+
+.verTodos:hover{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+#navegavel {
+    width: 100%;
+    background-color: var(--preto);
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    position: fixed;
+    top: 0;
+}
+
+#navegavel.scrolled {
+    background-color: var(--pretoOpacity);
+}
+
+#navegavel > img { 
+    width: 40px;
+    margin-left: 10px;   
+}
+
+#navegavel > ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+#navegavel > ul > li > a{
+    text-decoration: none;
+    color: white;
+}
+
+.propaganda {
+    aspect-ratio: 16/9;
+    width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+section {
+    height: 100vh;
+    background-color: var(--preto);
+}
+
+#superEsportivos {
+    background-image: url(/src/LaFerrariInterior.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+#superEsportivos > div{
+    background-color: var(--pretoOpacity);
+    box-shadow: 4px 4px 5px rgb(0, 0, 0);  
+    text-align: center;
+    margin-bottom: 100px;
+    color: white;
+    width: 1300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+#superEsportivos > div > button{
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+}
+
+#granTurismo {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#imagensTurismo > img{
+    width: 700px;
+    height: 450px;
+    border-radius: 100px 0;
+    border: 2px solid var(--vermelho);
+    box-shadow: 10px 10px 1px var(--vermelho);
+}
+
+#imagensTurismo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+#imagensTurismo > button{
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background-color: #ffffff;
+}
+
+#granTurismoDescs > p {
+    text-align: center;
+    font-size: 2em;
+    text-shadow: 3px 3px 1px #000000;
+}
+
+#granturismoHUM {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 500px;
+}
+
+#suv{
+    background-color: var(--vermelho);
+    background-image: url(/src/puroSangueInterior.avif);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    background-color: var(--preto);
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+#suv > div{
+    width: 45%;
+    height: 100%;
+    background-color: var(--pretoOpacity);
+    box-shadow: 4px 4px 5px rgb(0, 0, 0);  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#suv > div > div{
+    margin: 40px 30px;
+    color: white;
+}
+
+#suv > div > div > h1{
+    text-align: center;
+}
+
+#suv > div > div > p{
+    text-align: justify;
+}
+
+#suv > div > img{
+    width: 650px;
+    height: 300px;
+}
+
+#especiais{
+    background-image: url(/src/competizione.webp);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    color: white;
+    text-shadow: 5px 1px 10px black;
+    padding: 100px;
+}
+
+#especiais > div{
+    background-color: var(--pretoOpacity);
+    box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.855);
+    padding: 30px;
+    width: 1000px;
+    height: 155px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+} 
+
+#corrida{
+    background-image: url(/src/sf25.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding: 50px 50px 0 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+#corrida > img{
+    width: 600px;
+}
+#corrida > div{
+    text-shadow: 5px 1px 10px black;
+    width: 400px;
+    height: 350px;
+    background-color: var(--pretoOpacity);
+    color: white;
+    padding: 20px;
+    box-shadow: 4px 4px 5px black;
+    display: flex;
+    justify-content: space-betweens;
+    flex-direction: column;
+}
